@@ -1,0 +1,8 @@
+{
+  "name": "my-claude-mods",
+  "owner": { "name": "Shalev" },
+  "plugins": [
+    { "name": "thinking-styles", "source": "./thinking-styles", "description": "Orange step-by-step bar for the thinking line, with /thinking-style" },
+    { "name": "golden-hour", "source": "./golden-hour", "description": "Sunset theme: sky, sea and palm trees, dark mode" }
+  ]
+}
